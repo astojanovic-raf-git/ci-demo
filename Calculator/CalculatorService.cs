@@ -17,10 +17,14 @@ namespace Calculator
         {
             return a - b;
         }
+        public int Multiply(int a, int b)
+        {
+            return a * b;
+        }
 
         public int Divide(int a, int b)
         {
-            return a / b; // namerno bez provere nule
+            return a / b;
         }
     }
 }
