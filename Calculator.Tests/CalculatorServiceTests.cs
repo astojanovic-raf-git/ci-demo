@@ -41,4 +41,11 @@ public class CalculatorServiceTests
         var result = _calculator.Multiply(4, 3);
         Assert.Equal(12, result);
     }
+
+    [Fact]
+    public void Modulo_ReturnsRemainder()
+    {
+        var result = _calculator.Modulo(10, 3);
+        Assert.Equal(1, result);
+    }
 }
