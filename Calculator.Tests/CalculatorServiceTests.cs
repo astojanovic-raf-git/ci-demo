@@ -46,6 +46,6 @@ public class CalculatorServiceTests
     public void Modulo_ReturnsRemainder()
     {
         var result = _calculator.Modulo(10, 3);
-        Assert.Equal(2, result);
+        Assert.Equal(1, result);
     }
 }
