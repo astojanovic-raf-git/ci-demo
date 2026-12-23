@@ -39,6 +39,6 @@ public class CalculatorServiceTests
     public void Multiply_ReturnsCorrectProduct()
     {
         var result = _calculator.Multiply(4, 3);
-        Assert.Equal(13, result);
+        Assert.Equal(12, result);
     }
 }
